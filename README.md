@@ -38,15 +38,15 @@
     </td>
     <td width="50%" valign="top">
 
-### [lawyerch-dev](https://github.com/lawyerch-dev) · AI 开发
+### [coding-products](https://github.com/coding-products) · AI 开发
 
 给开发者的 AI 工具与工程模板。
 
 做法律工具时顺手沉淀下来的工程能力：文档处理、桌面应用、Agent 工具链。
 
-- [`dev-resources`](https://github.com/lawyerch-dev/dev-resources) — 动效 / 音效 / 图标 / UI 索引
-- [`cc-ai-tools`](https://github.com/lawyerch-dev/cc-ai-tools) — 可扩展启动器与插件平台
-- [`cc-md-editor`](https://github.com/lawyerch-dev/cc-md-editor) — Markdown 编辑器
+- [`dev-resources`](https://github.com/coding-products/dev-resources) — 动效 / 音效 / 图标 / UI 索引
+- [`cc-ai-tools`](https://github.com/coding-products/cc-ai-tools) — 可扩展启动器与插件平台
+- [`cc-md-editor`](https://github.com/coding-products/cc-md-editor) — Markdown 编辑器
 
     </td>
   </tr>
@@ -73,7 +73,7 @@
 
 - 个人站：[lawyerch.cn](https://lawyerch.cn)
 - 邮箱：[lawyerch@foxmail.com](mailto:lawyerch@foxmail.com)
-- 组织：[@law-products](https://github.com/law-products) · [@lawyerch-dev](https://github.com/lawyerch-dev)
+- 组织：[@law-products](https://github.com/law-products) · [@coding-products](https://github.com/coding-products)
 - 交流：直接在相关仓库开 Issue 或 Discussion
 
 <sub>法律问题请走正式委托；这里主要聊工具、方法与工程。</sub>
