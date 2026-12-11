@@ -47,6 +47,7 @@
 - [`dev-resources`](https://github.com/coding-products/dev-resources) — 动效 / 音效 / 图标 / UI 索引
 - [`cc-ai-tools`](https://github.com/coding-products/cc-ai-tools) — 可扩展启动器与插件平台
 - [`cc-md-editor`](https://github.com/coding-products/cc-md-editor) — Markdown 编辑器
+- [`lawyerch-sites`](https://github.com/coding-products/lawyerch-sites) — 律师个人网站与子站模板
 
     </td>
   </tr>
